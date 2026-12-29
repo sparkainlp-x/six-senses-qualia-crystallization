@@ -70,3 +70,12 @@ proxies. Zero external replication. Bars never moved; breaks stay published.
 
 ## Licence
 AGPL-3.0-only. Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP).
+
+- Deep round2 (deep2/): **17/20 + 17/20**, repair **2/4 + 2/4**.
+  Competition phase diagram crystal 0.001 at agreement 0.1 to 1.000
+  at 0.9. Fragment leak scales down with dimension. Comfort is
+  grounded proxies only (spectral smoothness, slow envelope,
+  diversity preserved); a human pilot is still needed and no human
+  comfort claim is made. Break kept: pi-trap not reproduced in sense
+  geometry here; order aligned to a wrong reference is still order,
+  not meaning.

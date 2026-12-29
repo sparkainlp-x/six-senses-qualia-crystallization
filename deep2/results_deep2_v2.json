@@ -1,0 +1,28 @@
+{
+ "K": {
+  "R_ref0": 1.0,
+  "R_ref01": 1.0,
+  "comfort_mult_diff": 0.3220934307213416,
+  "smooth_diff": 0.0560010931618351,
+  "score": "2/4",
+  "checks": [
+   false,
+   true,
+   true,
+   false
+  ]
+ },
+ "L": {
+  "R_ref0": 1.0,
+  "R_ref01": 1.0,
+  "comfort_mult_diff": 0.3220934307213416,
+  "smooth_diff": 0.0560010931618351,
+  "score": "2/4",
+  "checks": [
+   false,
+   true,
+   true,
+   false
+  ]
+ }
+}

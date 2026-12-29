@@ -21,3 +21,8 @@ Deep make100 (deep/): E/F 17/20+17/20, repair V2 2/4+2/4, tests 6/6.
 Competition sharpens meaning threshold 1.000 vs 0.11; hexagon 3way
 RMSE 0.087; observer cliff gated 1.000; breaks D2/D3/D5/D7 + R1/R2 kept.
 See deep/SUMMARY.md.
+
+Deep round2 (deep2/): I/J 17/20+17/20, repair 2/4+2/4, tests 6/6.
+Competition phase diagram 0.001->1.000; leak dim scaling; comfort
+proxies only, human pilot needed; pi-trap not reproduced in sense
+geometry, order is not meaning. See deep2/SUMMARY.md.
