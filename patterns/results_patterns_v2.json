@@ -1,0 +1,28 @@
+{
+ "C": {
+  "values": {
+   "Q1": 0.5375000000000001,
+   "dim": 0.52625,
+   "block_diff": 0.033125
+  },
+  "checks": [
+   false,
+   false,
+   true
+  ],
+  "score": 1
+ },
+ "D": {
+  "values": {
+   "Q1": 0.515625,
+   "dim": 0.51625,
+   "block_diff": 0.034375
+  },
+  "checks": [
+   false,
+   false,
+   true
+  ],
+  "score": 1
+ }
+}

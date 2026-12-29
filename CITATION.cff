@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Six Senses Qualia Crystallization"
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-Francois"
+    affiliation: "Spark AI NLP"
+version: "1.0.0"
+date-released: "2026-12-28"
+license: AGPL-3.0-only
